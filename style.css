@@ -1,0 +1,129 @@
+.hero {
+    min-height: 800px;
+    
+}
+
+body {
+    background: linear-gradient(
+        110deg,
+        #2c184e 0%,
+        #0c0c12 50%,
+        #171a41 100%
+    );
+    color: #f4f0ff;
+}
+
+.souligne{
+    color: chocolate;
+   
+}
+.th{
+    color: chocolate;
+}
+
+.nav-link{
+     color: #EAF2FF;
+     text-transform: uppercase;
+}
+
+.nav-link:hover {
+    color: #22D3EE;
+    background-color: #26345F;
+    border-radius: 5px;
+    padding: 5px 10px;
+}
+
+ .images{
+    max-height: 550px;
+    
+}
+
+@media (min-width:780px){
+    .images {
+        position: relative;
+        left: 13rem;
+        top: 3rem;
+    }
+}
+
+@media (max-width:760px){
+    .images {
+        position: relative;
+        right:2rem;
+        top: 3rem;
+        
+    }
+}
+
+.image {
+    width: 514px;
+}
+
+@media (min-width:780px){
+    .image {
+        position: relative;
+        left: .1%;
+        min-width: 636px;
+        border: black;
+        border-radius: 3px;
+    }
+}
+
+.bg-contact {
+    background: linear-gradient(
+        110deg,
+        #2c184e 0%,
+        #0c0c12 50%,
+        #171a41 100%
+    );
+}
+
+
+.navbar-toggler {
+    border-color: #0dcaf0;
+}
+
+.navbar-toggler-icon {
+    filter: invert(66%) sepia(88%) saturate(1200%) hue-rotate(150deg);
+}
+
+@media (max-width:760px){
+    .cl{
+        position: relative;
+        left:10px ;
+        
+    }
+}
+
+@media (min-width:760px){
+    .cl{
+        position: relative;
+        left: 250px;
+       
+    }
+}
+
+@media (min-width:760px){
+    .cr{
+        position: relative;
+        left: 250px;
+    }
+}
+
+
+@media (max-width:760px){
+    .cr{
+        position: relative;
+        left: 3px;
+    }
+}
+
+.bg-cont:hover{
+   color:white;
+  background-color: #0dcaf0;
+  border: none;
+  transition: .4s;
+}
+
+
+

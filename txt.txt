@@ -1,0 +1,16 @@
+<div class="d-flex gap-5 justify-content-between mt-2 pt-3 border-top  border-white border-opacity-25">
+    <div>
+      <h3 class="fw-bold mb-1">10+</h3>
+      <small class="text-white-50">Projets</small>
+    </div>
+
+    <div>
+      <h3 class="fw-bold mb-1 text-center">3</h3>
+      <small class="text-white-50">technologies</small>
+    </div>
+
+    <div>
+      <h3 class="fw-bold mb-1 ">100%</h3>
+      <small class="text-white-50 ms-3">Motivé</small>
+    </div>
+   </div>
