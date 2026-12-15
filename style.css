@@ -44,22 +44,7 @@ body {
         left: 13rem;
         top: 3rem;
     }
-}
 
-@media (max-width:760px){
-    .images {
-        position: relative;
-        right:2rem;
-        top: 3rem;
-        
-    }
-}
-
-.image {
-    width: 514px;
-}
-
-@media (min-width:780px){
     .image {
         position: relative;
         left: .1%;
@@ -67,6 +52,85 @@ body {
         border: black;
         border-radius: 3px;
     }
+
+    .cl{
+        position: relative;
+        left: 50px;
+       
+    }
+
+    .cr{
+        position: relative;
+        left: 30px;
+    }
+
+}
+
+@media (max-width:768px){
+    .images {
+        position: relative;
+        left:.1rem;
+        top: 3rem;
+        padding: .1px;
+        
+    }
+
+    .cl{
+        position: relative;
+        left:10px ;
+        
+    }
+
+    .cr{
+        position: relative;
+        left: 3px;
+    }
+
+    .navbar-toggler{
+        position: relative;
+        left: .1rem;
+        bottom: .1rem; ;
+     }
+     
+     .h1-navbar{
+        position: relative;
+        right: .5rem;
+        font-size: 25px;
+     }
+
+     .navbar{
+        padding: 2px;
+     }
+
+
+     .bg-cont{
+        position: relative;
+        left: 20px;
+     }
+
+     .reseaux{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+     }
+    
+    .h3-premiere{
+        font-size: 20px;
+        position: relative;
+        right: 5px;
+    }
+
+    .badges{
+        position: relative;
+        right: 15px;
+    }
+    .image{
+        width: 50px;
+    }
+}
+
+.image {
+    width: 514px;
 }
 
 .bg-contact {
@@ -87,37 +151,6 @@ body {
     filter: invert(66%) sepia(88%) saturate(1200%) hue-rotate(150deg);
 }
 
-@media (max-width:760px){
-    .cl{
-        position: relative;
-        left:10px ;
-        
-    }
-}
-
-@media (min-width:760px){
-    .cl{
-        position: relative;
-        left: 250px;
-       
-    }
-}
-
-@media (min-width:760px){
-    .cr{
-        position: relative;
-        left: 250px;
-    }
-}
-
-
-@media (max-width:760px){
-    .cr{
-        position: relative;
-        left: 3px;
-    }
-}
-
 .bg-cont:hover{
    color:white;
   background-color: #0dcaf0;
@@ -125,5 +158,84 @@ body {
   transition: .4s;
 }
 
+
+/* Image de la carte */
+.image {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Technologies */
+.technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* lien */
+.visite{
+    display: inline-block;
+    margin-top: 25px;
+    text-align: center;
+    position: relative;
+    left: 50px;
+}
+
+/* Tablettes */
+@media screen and (max-width: 768px) {
+
+    .image {
+        height: 280px;
+    }
+
+    .card-body {
+        padding: 30px;
+    }
+
+}
+
+/* Téléphones */
+@media screen and (max-width: 576px) {
+
+    .projet {
+        width: 100%;
+    }
+
+    .image {
+        height: 230px;
+    }
+
+    .card-body {
+        padding: 15px;
+    }
+
+    .technologies {
+        gap: 8px;
+    }
+
+    .voir-site {
+        margin-top: 20px;
+    }
+
+}
+
+/* Très petits téléphones */
+@media screen and (max-width: 375px) {
+
+    .image {
+        height: 190px;
+    }
+
+    .card-body h3 {
+        font-size: 22px;
+    }
+
+    .card-body p {
+        font-size: 14px;
+    }
+
+}
 
 
