@@ -35,19 +35,31 @@ body {
 
  .images{
     max-height: 550px;
-    
+}
+
+form-control,
+.form-select {
+    padding: 12px;
+    border: 1px solid #ded5ed;
+    border-radius: 8px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #f97316;
+    box-shadow: 0 0 0 0.2rem rgba(249, 115, 22, 0.15);
 }
 
 @media (min-width:780px){
     .images {
         position: relative;
-        left: 13rem;
+        left: 25px;
         top: 3rem;
     }
 
     .image {
         position: relative;
-        left: .1%;
+        left: .1;
         min-width: 636px;
         border: black;
         border-radius: 3px;
@@ -70,9 +82,9 @@ body {
     .images {
         position: relative;
         left:.1rem;
-        top: 3rem;
+        top: .1rem;
         padding: .1px;
-        
+       
     }
 
     .cl{
@@ -122,10 +134,7 @@ body {
 
     .badges{
         position: relative;
-        right: 15px;
-    }
-    .image{
-        width: 50px;
+        right: 5px;
     }
 }
 
@@ -180,7 +189,7 @@ body {
     margin-top: 25px;
     text-align: center;
     position: relative;
-    left: 50px;
+    left: 35px;
 }
 
 /* Tablettes */
@@ -188,6 +197,7 @@ body {
 
     .image {
         height: 280px;
+        width: 100%;
     }
 
     .card-body {
