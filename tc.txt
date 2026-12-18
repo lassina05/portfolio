@@ -1,0 +1,258 @@
+.hero {
+    min-height: 800px;
+    
+}
+
+body {
+    background: linear-gradient(
+        110deg,
+        #2c184e 0%,
+        #0c0c12 50%,
+        #171a41 100%
+    );
+    color: #f4f0ff;
+}
+.souligne{
+    color: chocolate;
+   
+}
+.th{
+    color: chocolate;
+}
+
+.nav-link{
+     color: #EAF2FF;
+     text-transform: uppercase;
+}
+
+.nav-link:hover {
+    color: #22D3EE;
+    background-color: #26345F;
+    border-radius: 5px;
+    padding: 5px 10px;
+}
+
+ .images{
+    max-height: 550px;
+}
+
+form-control,
+.form-select {
+    padding: 12px;
+    border: 1px solid #ded5ed;
+    border-radius: 8px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #f97316;
+    box-shadow: 0 0 0 0.2rem rgba(249, 115, 22, 0.15);
+}
+
+@media (min-width:780px){
+    .images {
+        position: relative;
+        left: 25px;
+        top: 3rem;
+    }
+
+    .image {
+        position: relative;
+        left: .1;
+        min-width: 636px;
+        border: black;
+        border-radius: 3px;
+    }
+
+    .cl{
+        position: relative;
+        left: 50px;
+       
+    }
+
+    .cr{
+        position: relative;
+        left: 30px;
+    }
+
+}
+
+@media (max-width:768px){
+    .images {
+        position: relative;
+        left:.1rem;
+        top: .1rem;
+        padding: .1px;
+       
+    }
+
+    .cl{
+        position: relative;
+        left:10px ;
+        
+    }
+
+    .cr{
+        position: relative;
+        left: 3px;
+    }
+
+    .navbar-toggler{
+        position: relative;
+        left: .1rem;
+        bottom: .1rem; ;
+     }
+     
+     .h1-navbar{
+        position: relative;
+        right: .5rem;
+        font-size: 25px;
+     }
+
+     .navbar{
+        padding: 2px;
+     }
+
+
+     .bg-cont{
+        position: relative;
+        left: 20px;
+     }
+
+     .reseaux{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+     }
+    
+    .h3-premiere{
+        font-size: 20px;
+        position: relative;
+        right: 5px;
+        text-align: center;
+    }
+    .bi-about{
+        position: relative;
+        left: 9rem;
+    }
+    #about .para{
+        text-align: center;
+    }
+
+    .badges{
+        position: relative;
+        right: 5px;
+    }
+}
+
+.image {
+    width: 514px;
+}
+
+.bg-contact {
+    background: linear-gradient(
+        110deg,
+        #2c184e 0%,
+        #0c0c12 50%,
+        #171a41 100%
+    );
+}
+
+
+.navbar-toggler {
+    border-color: #0dcaf0;
+}
+
+.navbar-toggler-icon {
+    filter: invert(66%) sepia(88%) saturate(1200%) hue-rotate(150deg);
+}
+
+.bg-cont:hover{
+   color:white;
+  background-color: #0dcaf0;
+  border: none;
+  transition: .4s;
+}
+
+
+/* Image de la carte */
+.image {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Technologies */
+.technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* lien */
+.visite{
+    display: inline-block;
+    margin-top: 25px;
+    text-align: center;
+    position: relative;
+    left: 35px;
+}
+
+/* Tablettes */
+@media screen and (max-width: 768px) {
+
+    .image {
+        height: 280px;
+        width: 100%;
+    }
+
+    .card-body {
+        padding: 30px;
+    }
+
+}
+
+/* Téléphones */
+@media screen and (max-width: 576px) {
+
+    .projet {
+        width: 100%;
+    }
+
+    .image {
+        height: 230px;
+    }
+
+    .card-body {
+        padding: 15px;
+    }
+
+    .technologies {
+        gap: 8px;
+    }
+
+    .voir-site {
+        margin-top: 20px;
+    }
+
+}
+
+/* Très petits téléphones */
+@media screen and (max-width: 375px) {
+
+    .image {
+        height: 190px;
+    }
+
+    .card-body h3 {
+        font-size: 22px;
+    }
+
+    .card-body p {
+        font-size: 14px;
+    }
+
+}
+
+

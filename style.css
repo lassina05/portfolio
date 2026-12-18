@@ -1,6 +1,10 @@
-.hero {
-    min-height: 800px;
-    
+
+/* =========================
+   STYLE GENERAL
+========================= */
+
+* {
+    box-sizing: border-box;
 }
 
 body {
@@ -10,19 +14,29 @@ body {
         #0c0c12 50%,
         #171a41 100%
     );
+
     color: #f4f0ff;
 }
-.souligne{
-    color: chocolate;
-   
+
+.hero {
+    min-height: 800px;
 }
-.th{
+
+.souligne {
     color: chocolate;
 }
 
-.nav-link{
-     color: #EAF2FF;
-     text-transform: uppercase;
+.th {
+    color: chocolate;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.nav-link {
+    color: #EAF2FF;
+    text-transform: uppercase;
 }
 
 .nav-link:hover {
@@ -32,11 +46,36 @@ body {
     padding: 5px 10px;
 }
 
- .images{
-    max-height: 550px;
+.navbar-toggler {
+    border-color: #0dcaf0;
 }
 
-form-control,
+.navbar-toggler-icon {
+    filter: invert(66%) sepia(88%) saturate(1200%) hue-rotate(150deg);
+}
+
+.bg-cont:hover {
+    color: white;
+    background-color: #0dcaf0;
+    border: none;
+    transition: .4s;
+}
+
+/* =========================
+   IMAGE ACCUEIL
+========================= */
+
+.images {
+    display: block;
+    height: 40rem;
+    object-fit: cover;
+}
+
+/* =========================
+   FORMULAIRE
+========================= */
+
+.form-control,
 .form-select {
     padding: 12px;
     border: 1px solid #ded5ed;
@@ -49,106 +88,6 @@ form-control,
     box-shadow: 0 0 0 0.2rem rgba(249, 115, 22, 0.15);
 }
 
-@media (min-width:780px){
-    .images {
-        position: relative;
-        left: 25px;
-        top: 3rem;
-    }
-
-    .image {
-        position: relative;
-        left: .1;
-        min-width: 636px;
-        border: black;
-        border-radius: 3px;
-    }
-
-    .cl{
-        position: relative;
-        left: 50px;
-       
-    }
-
-    .cr{
-        position: relative;
-        left: 30px;
-    }
-
-}
-
-@media (max-width:768px){
-    .images {
-        position: relative;
-        left:.1rem;
-        top: .1rem;
-        padding: .1px;
-       
-    }
-
-    .cl{
-        position: relative;
-        left:10px ;
-        
-    }
-
-    .cr{
-        position: relative;
-        left: 3px;
-    }
-
-    .navbar-toggler{
-        position: relative;
-        left: .1rem;
-        bottom: .1rem; ;
-     }
-     
-     .h1-navbar{
-        position: relative;
-        right: .5rem;
-        font-size: 25px;
-     }
-
-     .navbar{
-        padding: 2px;
-     }
-
-
-     .bg-cont{
-        position: relative;
-        left: 20px;
-     }
-
-     .reseaux{
-        display: flex;
-        align-items: center;
-        justify-content: center;
-     }
-    
-    .h3-premiere{
-        font-size: 20px;
-        position: relative;
-        right: 5px;
-        text-align: center;
-    }
-    .bi-about{
-        position: relative;
-        left: 9rem;
-    }
-    #about .para{
-        text-align: center;
-    }
-
-    .badges{
-        position: relative;
-        right: 5px;
-    }
-}
-
-.image {
-    width: 514px;
-}
-
 .bg-contact {
     background: linear-gradient(
         110deg,
@@ -158,101 +97,179 @@ form-control,
     );
 }
 
+/* =========================
+   SECTION PROJETS
+========================= */
 
-.navbar-toggler {
-    border-color: #0dcaf0;
+/* Cartes */
+#projet .card {
+    height: 100%;
+    overflow: hidden;
 }
 
-.navbar-toggler-icon {
-    filter: invert(66%) sepia(88%) saturate(1200%) hue-rotate(150deg);
-}
-
-.bg-cont:hover{
-   color:white;
-  background-color: #0dcaf0;
-  border: none;
-  transition: .4s;
-}
-
-
-/* Image de la carte */
-.image {
+/* Conteneur des images */
+#projet .card-img {
     width: 100%;
-    height: 340px;
-    object-fit: cover;
+    overflow: hidden;
+}
+
+/* Images des projets */
+#projet .image {
     display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 280px;
+    object-fit:fill;
+    object-position: center;
+    background-color: #ffffff;
 }
 
 /* Technologies */
 .technologies {
     display: flex;
     flex-wrap: wrap;
-    gap: 12px;
+    align-items: center;
+    gap: 10px;
 }
 
-/* lien */
-.visite{
+.tech-badge {
+    display: inline-block;
+    color: #ffffff;
+    font-weight: bold;
+    background-color: rgba(13, 202, 240, 0.75);
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+/* Liens des projets */
+.visite {
     display: inline-block;
     margin-top: 25px;
-    text-align: center;
-    position: relative;
-    left: 35px;
 }
 
-/* Tablettes */
-@media screen and (max-width: 768px) {
+/* =========================
+   RESPONSIVE TABLETTE
+========================= */
 
-    .image {
-        height: 280px;
-        width: 100%;
+@media (max-width: 991.98px) {
+
+    .images {
+        position: static;
+        margin-top: 0;
     }
 
-    .card-body {
-        padding: 30px;
+    #projet .image {
+        height: 250px;
+    }
+
+    #projet .card-body {
+        padding: 24px;
     }
 
 }
 
-/* Téléphones */
-@media screen and (max-width: 576px) {
+/* =========================
+   RESPONSIVE MOBILE
+========================= */
 
-    .projet {
-        width: 100%;
+@media (max-width: 768px) {
+
+    .images {
+        position: static;
+        padding: 0;
     }
 
-    .image {
+    .cl,
+    .cr {
+        position: static;
+    }
+
+    .navbar-toggler {
+        position: static;
+    }
+
+    .h1-navbar {
+        font-size: 25px;
+    }
+
+    .navbar {
+        padding: 2px;
+    }
+
+    .bg-cont {
+        position: static;
+    }
+
+    .reseaux {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .h3-premiere {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .bi-about {
+        display: inline-block;
+    }
+
+    #about .para {
+        text-align: center;
+    }
+
+    .badges {
+        position: static;
+    }
+
+}
+
+/* =========================
+   PETITS TELEPHONES
+========================= */
+
+@media (max-width: 575.98px) {
+
+    #projet .image {
         height: 230px;
     }
 
-    .card-body {
-        padding: 15px;
+    #projet .card-body {
+        padding: 16px;
     }
 
     .technologies {
         gap: 8px;
     }
 
-    .voir-site {
+    .visite {
         margin-top: 20px;
     }
 
 }
 
-/* Très petits téléphones */
-@media screen and (max-width: 375px) {
+/* =========================
+   TRES PETITS TELEPHONES
+========================= */
 
-    .image {
-        height: 190px;
+@media (max-width: 375px) {
+
+    #projet .image {
+        height: 200px;
     }
 
-    .card-body h3 {
+    #projet .card-body h3 {
         font-size: 22px;
     }
 
-    .card-body p {
+    #projet .card-body p {
         font-size: 14px;
     }
 
+    .tech-badge {
+        padding: 6px 9px;
+        font-size: 13px;
+    }
+
 }
-
-

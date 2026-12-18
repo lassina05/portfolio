@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfolio</title>
+</head>
+<body>
+   <div class=" border-secondary hero border-bottom mb-3">
+    <header class="p-3 ">
+      <div class="navbar navbar-expand-md border py-3 rounded-4 px-3   flex-grow-1  flex-wrap p-0">
+        <div class="flex-grow-1 ">
+           <h1 class="text-white h1-navbar">
+            <i class="bi bi-code-slash bg-info text-dark me-3 px-3 py-1 rounded-2  "></i>
+            Konate Lassina
+        </h1>
+       </div>
+       <button class="navbar navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+          <span class="navbar-toggler-icon "></span>
+       </button>
+      <nav class=" collapse navbar-collapse justify-content-between  text-center" id="menu">
+        <div class="navbar navbar-nav gap-md-3 ">
+         <a href="#accueil" class="nav-link ">Accueil</a>
+         <a href="#about" class="nav-link ">À propos</a>
+         <a href="#competence" class="nav-link ">Compétences</a>
+         <a href="#projet" class="nav-link">Projets</a>
+         
+    </div>
+      <a href="#contact" class="btn  btn-info text-uppercase px-5 text-dark rounded-4 ">Contact</a>
+      </nav>
+    </section>
+    </div>
+    </header>
+    <section id="accueil" class="py-2">
+    <div class="container">
+      <div class="row g-5">
+
+        <div class="col-md-6 py-5">
+      <p class="text-uppercase text-white">
+        <i class=" bi bi-code-slash  ms-2 display-7"></i>
+        Portfolio
+      </p>
+      <h1 class="display-4 fw-bold text-white h1-accueil">
+        Bonjour, je suis <span class="souligne ">Konaté Lassina</span> 
+      </h1>
+      <p class="lead ">Développeur web passionné par la création de sites modernes et responsives.</p>
+      <p class="lead ">Je crée des interfaces modernes, élégantes et adaptées à tous les écrans grâce à mes compétences en développement web.</p>
+     <div class="d-flex flex-wrap gap-4 mb-4">
+      <button class="btn btn-dark p-3 text-uppercase"><a href="#projet" class="text-decoration-none text-white">Découvrez mes projets →</a></button>
+      <button class="btn btn-outline-light  text-uppercase bg-cont  fw-bold p-3">
+        <a href="#contact" class="text-decoration-none  text-white ">Me contacter</a>
+        <i class="bi bi-envelope ms-2 fs-5 "></i>
+      </button>
+    </div>
+    <div class="d-flex gap-4">
+    <span>
+      <i class="bi bi-check-circle text-success "></i>
+      Passionné par le développement web
+
+    </span>
+
+    
+    <span>
+      <i class="bi bi-check-circle text-success "></i>
+      Je crée des solutions digitales.
+    </span>
+   </div>
+   <div class="d-flex gap-4  mt-3 reseaux">
+     <a href="#" class="btn btn-outline-light rounded-circle"><i class="bi bi-github"></i></a>
+     <a href="#" class="btn btn-outline-light rounded-circle"><i class="bi bi-linkedin text-primary"></i></a>
+     <a href="#" class="btn btn-outline-light rounded-circle"><i class="bi bi-envelope-fill"></i></a>
+     <a href="#" class="btn btn-outline-light rounded-circle"><i class="bi bi-whatsapp text-success"></i></a>
+   </div>
+      </div>
+
+      <div class="col-md-6">
+        <img src="images/WhatsApp Image 2026-12-03 at 16.36.05.png" class="img-fluid rounded-5 images   border border-info mb-5" alt="portrait de Konaté Lassina">
+      </div>
+      </div>
+      </div>
+    </section>
+  </div>
+
+  <main>
+  <section id="about" class="py-5">
+    <div class="container">
+     <h1 class="text-center text-uppercase mb-5 th mt-2">À propos de moi</h1>
+
+     <div class="row g-5">
+      <div class="col-md-6">
+        <h2 class="mb-3 display-5 fw-bold h1-accueil">Un peu plus sur moi</h2>
+        
+        <p class="lead">
+          Je suis un développeur web passionné par la création de sites modernes, élégants et responsives. J'aime transformer les idées en expériences numériques simples et agréables à utiliser.
+        </p>
+        <p class="lead">
+          Motivé et curieux, je développe continuellement mes compétences pour concevoir des projets web de qualité.
+        </p>
+
+        <div class="d-flex gap-5 justify-content-between mt-2 pt-3 border-top  border-white border-opacity-25">
+          <div>
+            <h3 class="fw-bold mb-1 text-info">4+</h3>
+            <small class="text-white-50 ">Projets</small>
+          </div>
+      
+          <div>
+            <h3 class="fw-bold mb-1 text-center text-info">4</h3>
+            <small class="text-white-50">technologies</small>
+          </div>
+      
+          <div>
+            <h3 class="fw-bold mb-1 text-info">100%</h3>
+            <small class="text-white-50 ms-3">Motivé</small>
+          </div>
+         </div>
+      </div>
+      <div class="col-md-6">
+        <div class="row g-3">
+          <div class="col-12 col-lg-6">
+             <div class="border border-secondary rounded-3 bg-dark p-3 h-100">
+              <i class="bi bi-code-slash bi-about h3-premiere   text-info fs-2"></i>
+              <h3 class="text-white mt-2 h3-premiere">Développeur web</h3>
+              <p class="text-light mb-0 para">Création de sites web modernes.</p>
+             </div>
+          </div>
+
+
+          <div class="col-12 col-lg-6">
+            <div class="border border-secondary rounded-3 bg-dark p-3 h-100">
+             <i class="bi bi-phone bi-about text-info fs-2"></i>
+             <h3 class="text-white mt-2 h3-premiere">Responsive design</h3>
+             <p class="text-light mb-0 para">Adaptation à tous les écrans.</p>
+            </div>
+         </div>
+
+
+         <div class="col-12 col-lg-6">
+          <div class="border border-secondary rounded-3 bg-dark p-3 h-100">
+           <i class="bi bi-lightbulb bi-about  text-info fs-2"></i>
+           <h3 class="text-white mt-2 h3-premiere">Créativité</h3>
+           <p class="text-light mb-0 para">Des idées et des solutions.</p>
+          </div>
+       </div>
+
+
+       <div class="col-12 col-lg-6">
+        <div class="border border-secondary rounded-3 bg-dark p-3 h-100">
+         <i class="bi bi-graph-up-arrow bi-about  text-info fs-2"></i>
+         <h3 class="text-white mt-2 h3-premiere">Progression</h3>
+         <p class="text-light mb-0 para">Apprentissage continue.</p>
+        </div>
+     </div>
+
+        </div>
+      </div>
+     </div>
+
+    </div>
+  </section>
+
+  <section id="competence" class="py-5">
+    <div class="container">
+       <h1 class="text-center text-uppercase mb-4 th mt-2">Mes compétences</h1>
+       <p class="text-center lead">Les technologies et outils que j'utilise pour créer des expériences web modernes.</p>
+
+         <div class="row g-3">
+
+          <div class="col-6">
+
+            <div class="card text-center rounded-4 shadow bg-dark">
+               <img src="images/html.svg" alt="logo html" class="mx-auto mt-4  rounded-3 bg-white mb-2" width="100">
+
+               <div class="card-body">
+                <h5 class="text-white fw-bold mb-3">HTML5</h5>
+                <p class="text-white">Structure des pages web</p>
+                <span class="badge badges rounded-pill px-3 py-2 text-white bg-info fs-6">Développement</span>
+             </div>
+            </div>
+          </div>
+
+
+          <div class="col-6">
+
+            <div class="card text-center rounded-4 shadow bg-dark">
+               <img src="images/css.svg" alt="logo html" class="mx-auto mt-4  rounded-3 bg-white mb-2" width="100">
+
+               <div class="card-body">
+                <h5 class="text-white fw-bold mb-3">CSS3</h5>
+                <p class="text-white">Style et mise en page</p>
+                <span class="badge badges rounded-pill px-3 py-2 text-white bg-info fs-6">Développement</span>
+             </div>
+            </div>
+          </div>
+
+          <div class="col-6">
+
+            <div class="card text-center rounded-4 shadow bg-dark">
+               <img src="images/bootstrap.svg" alt="logo html" class="mx-auto mt-4  rounded-3 bg-white p-1 mb-2" width="100">
+
+               <div class="card-body">
+                <h5 class="text-white  fw-bold mb-3">Bootstrap</h5>
+                <p class="text-white">Création de sites responsives</p>
+                <span class="badge badges rounded-pill px-3 py-2 text-white bg-info fs-6">Framework CSS</span>
+             </div>
+            </div>
+          </div>
+
+
+          <div class="col-6">
+
+            <div class="card text-center rounded-4 h-100 shadow bg-dark">
+               <img src="images/figma.svg" alt="logo html" class="mx-auto mt-4  rounded-3 bg-white p-1  mb-2" width="100">
+
+               <div class="card-body">
+                <h5 class="text-white fw-bold mb-3">Figma</h5>
+                <p class="text-white">Maquettes et design UI/UX</p>
+                <span class="badge rounded-pill px-3 py-2 text-white bg-info fs-6">Design</span>
+             </div>
+            </div>
+          </div>
+
+         </div>
+       </div>
+  </section>
+
+  <section id="projet" class="py-5">
+
+    <div class="container ">
+      <h1 class="text-center text-uppercase mb-4 th mt-2">Mes Projets</h1>
+
+      <p class=" lead text-center">Découvrir quelques projets réalisés avec passions</p>
+
+      <div class="row g-4">
+
+        <div class="col-lg-6 ">
+
+          <div class="card border-dark rounded-3 ">
+            <div class="card-img">
+              <img src="images/energie-fit.png" alt="" class="image rounded-1" width="100" >
+            </div>
+              <div class="card-body bg-dark">
+                  <h3 class="text-white">Energie Fit</h3>
+                  <p class="text-white mt-3">Plateforme web dédiée au fitness, à la musculation et au bien-être.</p>
+                  <span class="text-white fw-bold bg-info opacity-75 px-3 py-2 rounded-2">HTML</span>
+                  <span class="text-white fw-bold bg-info opacity-75 px-3 py-2 rounded-2 ms-3">CSS</span>
+                  <span class="text-white fw-bold bg-info opacity-75 px-3 py-2 rounded-2 ms-3">Bootstrap</span>
+                   
+                  <a href="#" class="ms-5 text-decoration-none text-info fw-bold visite">Voir le site 
+                    <i class="bi bi-arrow-up-right"></i>
+                  </a>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <div class="col-12 col-lg-6 ">
+
+          <div class="card border-dark rounded-3 ">
+            <div class="card-img">
+              <img src="images/Hotel.png" alt="" class="image rounded-1" height="320" >
+            </div>
+              <div class="card-body bg-dark">
+                  <h3 class="text-white">Site Hôtel</h3>
+                  <p class="text-white mt-3">Site web dédié aux services et réservations hôtelières.</p>
+                  <span class="text-white fw-bold bg-info opacity-75 px-3 py-2 rounded-2">HTML</span>
+                  <span class="text-white fw-bold bg-info opacity-75 px-3 py-2 rounded-2 ms-3">CSS</span>
+                  <span class="text-white fw-bold bg-info opacity-75 px-3 py-2 rounded-2 ms-3">Bootstrap</span>
+                   
+                  <a href="#" class="ms-5 text-decoration-none text-info fw-bold visite">Voir le site 
+                    <i class="bi bi-arrow-up-right"></i>
+                  </a>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <div class="col-12 col-lg-6 ">
+
+          <div class="card border-dark rounded-3 ">
+            <div class="card-img">
+              <img src="images/tech-system.png" alt="" class="image  rounded-1" >
+            </div>
+              <div class="card-body bg-dark">
+                  <h3 class="text-white">Tech System</h3>
+                  <p class="text-white mt-3">Site web moderne présentant les formations et services informatiques.</p>
+                  <span class="text-white fw-bold bg-info opacity-75 px-3 py-2 rounded-2">HTML</span>
+                  <span class="text-white fw-bold bg-info opacity-75 px-3 py-2 rounded-2 ms-3">CSS</span>
+                  <span class="text-white fw-bold bg-info opacity-75 px-3 py-2 rounded-2 ms-3">Bootstrap</span>
+                   
+                  <a href="" class="ms-5 text-decoration-none text-info fw-bold visite">Voir le site 
+                    <i class="bi bi-arrow-up-right"></i>
+                  </a>
+            </div>
+
+          </div>
+
+        </div>
+
+
+
+        <div class="col-12 col-lg-6 ">
+
+          <div class="card border-dark rounded-3 ">
+            <div class="card-img">
+              <img src="images/Restaurant.png" alt="" class="image rounded-1 object-fit-cover" height="340">
+            </div>
+              <div class="card-body bg-dark">
+                  <h3 class="text-white">Restaurant</h3>
+                  <p class="text-white mt-3">Site web moderne présentant les menus, services et spécialités du restaurant.</p>
+                  <span class="text-white fw-bold bg-info opacity-75 px-3 py-2 rounded-2">HTML</span>
+                  <span class="text-white fw-bold bg-info opacity-75 px-3 py-2 rounded-2 ms-3">CSS</span>
+                  <span class="text-white fw-bold bg-info opacity-75 px-3 py-2 rounded-2 ms-3">Bootstrap</span>
+                   
+                  <a href="#" class="ms-5 text-decoration-none text-info fw-bold visite">Voir le site 
+                    <i class="bi bi-arrow-up-right"></i>
+                  </a>
+            </div>
+
+          </div>
+
+        </div>
+        
+
+      </div>
+
+    </div>
+  </section>
+  <section id="contact" class="py-5">
+    <div class="container">
+     
+  <form action="">
+    <div class="bg-contact mb-2  rounded-3 ">
+      <h1 class="text-center text-uppercase mb-4  th mt-4 py-3">Entrons en contact</h1>
+      <p class="lead text-center mb-4 ">Une idée, un projet ou une collaboration ? Je serai ravi d'échanger avec vous.
+      <p class="ms-5 text-center">
+        <i class="bi bi-envelope text-info me-2"></i>
+        lassinkonate@903gmail.com
+      </p>
+      <p class="ms-2 text-center">
+        <i class="bi bi-geo-alt text-info me-2"></i>
+        Abidjan, Côte d'Ivoire
+      </p>
+      <p class="ms-5 text-center">
+        <i class="bi bi-chat-dots text-info me-2"></i>
+        Disponible pour vos projets
+      </p>
+      </p>
+
+      <div class="border-top rounded-bottom p-2 h-25 bg-white">
+        <h3 class="text-center text-uppercase text-info mb-5 th mt-2">Envoyer un message</h3>
+       <div class="container-fluid">
+        <div class="row g-3">
+       <div class="col-md-6">
+         <label for="nom" class="form-label souligne fs-5">Votre nom complet</label>
+         <input type="text" name="" id="nom" class="form-control fw-bold" placeholder="Votre nom" required>
+       </div>
+
+       <div class="col-md-6">
+        <label for="email" class="form-label souligne fs-5">Votre Email </label>
+        <input type="email" name="" id="email" class="form-control fw-bold" placeholder="exemple@gmail.com" required>
+      </div>
+
+      <div class="col-md-12">
+        <label for="projet" class="form-label souligne fs-5 ">Type de projet</label>
+        <select name="" id="projet" class="form-select" required>
+          <option value="" class="fw-bold">Sélectionner un projet</option>
+          <option value="site-vitrine" class="fw-bold">Site web vitrine</option>
+          <option value="portfolio" class="fw-bold">Portfolio personnel</option>
+          <option value="site-responsive" class="fw-bold">Refonte / Responsive design</option>
+          <option value="autre" class="fw-bold">Autre projet</option>
+        </select>
+      </div>
+
+      <div class="col-md-12">
+        <label for="message" class="form-label souligne fs-5">Votre message</label>
+        <textarea name="" id="message" class="form-control mb-4 fw-bold" rows="6" placeholder="Décrivez votre projet..." required></textarea>
+      </div>
+     
+     </div>
+     <button type="submit" class="btn mb-3  btn-info text-break text-uppercase fw-bold ">
+     <a href="mailto:lassinkonate903@gmail.com?subject=DEMANDE DE DEVIS&body=je veux un site" class="text-decoration-none text-dark">
+        Envoyer message
+        <i class="bi bi-send-fill ms-2"></i>
+      </a>
+      
+      
+    </button>
+
+    <button type="button" class=" ms-4 btn mb-3 btn-light opacity-100 text-success border border-success  text-uppercase fw-bold">
+      <a href="https://wa.me/2250574673974?text=Bonjour voulez-vous un site web" class="text-decoration-none text-success">
+        WhatsApp
+      <i class="bi bi-whatsapp ms-2"></i>
+      </a>
+        
+    </button>
+   </div>
+  </div>
+  </div>
+  </div>
+    
+  </form>
+  
+</div>
+       
+  </section>
+</main>
+
+<footer class="py-3 ">
+  <div class=" ">
+   <div class="row g-4 text-center">
+    <div class="col-md-6">
+      <div class=" mt-2 ">
+        <h5 class="text-white cl">
+          <i class="bi bi-code-slash  bg-info   text-dark me-2 px-3 py-1 rounded-2"></i>
+          Konate Lassina
+          
+        </h5>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="d-flex gap-4 align-items-center justify-content-center  cr">
+        <a href="#" class="btn btn-outline-light rounded-circle"><i class="bi bi-github"></i></a>
+        <a href="#" class="btn btn-outline-light rounded-circle"><i class="bi bi-linkedin text-primary"></i></a>
+        <a href="#" class="btn btn-outline-light rounded-circle"><i class="bi bi-envelope-fill"></i></a>
+        <a href="#" class="btn btn-outline-light rounded-circle"><i class="bi bi-whatsapp text-success"></i></a>
+      </div>
+    </div>
+    <div class="border-top mt-4 pt-3 text-center text-white">
+      <p class="mb-0">
+        &copy; 2026 Konate Lassina. Tous droits réservés.
+      </p>
+      <p class="small mt-3 text-info">
+        HTML . CSS . BOOTSTRAP . FIGMA
+        <a href="#accueil" class="btn btn-info ms-3 ">
+          <i class="bi bi-arrow-up"></i>
+          Retour
+        </a>
+      </p>
+    </div>
+   </div>
+  </div>
+
+   
+   
+  </div>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
