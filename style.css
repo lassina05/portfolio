@@ -12,7 +12,6 @@ body {
     );
     color: #f4f0ff;
 }
-
 .souligne{
     color: chocolate;
    
@@ -130,6 +129,14 @@ form-control,
         font-size: 20px;
         position: relative;
         right: 5px;
+        text-align: center;
+    }
+    .bi-about{
+        position: relative;
+        left: 9rem;
+    }
+    #about .para{
+        text-align: center;
     }
 
     .badges{
