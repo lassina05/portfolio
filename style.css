@@ -222,15 +222,7 @@ body {
     .badges {
         position: static;
     }
-    .navbar-toggler{
-        position: relative;
-        left: 15rem;
-        bottom: 2.3rem;
-    }
-    .h1-navbar{
-        position: relative;
-        right: .8rem;
-    }
+    
 
 }
 
@@ -255,6 +247,8 @@ body {
     .visite {
         margin-top: 20px;
     }
+
+    
 
 }
 
@@ -281,4 +275,32 @@ body {
         font-size: 13px;
     }
 
+    .navbar-toggler{
+        position: relative;
+        left: 15rem;
+        bottom: 2rem;
+        padding: 0.25rem 0.5rem;
+    }
+    .h1-navbar{
+        position: relative;
+        right: 1rem;
+        font-size: 1.5rem;
+    }
+
 }
+
+@media (max-width: 320px) {
+    .navbar-toggler{
+        position: relative;
+        left: 12.9rem;
+        bottom: 2rem;   
+    }
+
+    .h1-navbar{
+        position: relative;
+        right: 1rem;
+        font-size: 1.3rem;
+    }
+}
+
+
