@@ -222,6 +222,15 @@ body {
     .badges {
         position: static;
     }
+    .navbar-toggler{
+        position: relative;
+        left: 15rem;
+        bottom: 2.3rem;
+    }
+    .h1-navbar{
+        position: relative;
+        right: .8rem;
+    }
 
 }
 
